@@ -1,0 +1,17 @@
+.site-footer {
+  background: linear-gradient(135deg, #6B7FBD 0%, #5a6ba8 100%);
+  color: white;
+  padding: 30px 0;
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+.footer-content p {
+  margin: 0;
+  font-size: 14px;
+}
