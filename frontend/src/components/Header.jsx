@@ -28,22 +28,7 @@ const Header = () => {
     <header className="site-header">
       <div className="header-container">
         <Link to="/" className="logo-link">
-          <div className="logo">
-            <div className="logo-icon">
-              <svg viewBox="0 0 100 100" className="logo-svg">
-                <circle cx="30" cy="30" r="20" fill="#6B7FBD" opacity="0.3"/>
-                <circle cx="50" cy="50" r="25" fill="#6B7FBD" opacity="0.5"/>
-                <circle cx="70" cy="30" r="15" fill="#6B7FBD" opacity="0.7"/>
-                <path d="M 20 70 Q 50 50 80 70" stroke="#6B7FBD" fill="none" strokeWidth="3"/>
-              </svg>
-            </div>
-            <div className="logo-text">
-              <span className="logo-i">i</span>
-              <span className="logo-pool">Pool</span>
-              <span className="logo-care">Care</span>
-              <div className="logo-tagline">DE OLHO NA PISCINA, CUIDANDO DE VOCÊ</div>
-            </div>
-          </div>
+          <img src="https://ipoolcare.com/wp-content/uploads/2024/05/logo.png" alt="iPoolCare" className="logo-image" />
         </Link>
         
         <button 

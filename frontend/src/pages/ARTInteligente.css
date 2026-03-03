@@ -1,5 +1,6 @@
 .art-page {
   width: 100%;
+  overflow-x: hidden;
 }
 
 .container {
@@ -8,223 +9,362 @@
   padding: 0 30px;
 }
 
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
 /* Hero Section */
 .art-hero {
-  background: linear-gradient(135deg, #6B7FBD 0%, #8B9FDD 100%);
-  padding: 100px 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+  padding: 120px 0;
   text-align: center;
   color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.art-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+}
+
+.art-hero-content {
+  position: relative;
+  z-index: 1;
+  animation: fadeInUp 0.8s ease;
 }
 
 .art-hero-content h1 {
-  font-size: 56px;
-  font-weight: bold;
-  margin-bottom: 20px;
+  font-size: 64px;
+  font-weight: 900;
+  margin-bottom: 25px;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  letter-spacing: 1px;
 }
 
 .art-subtitle {
-  font-size: 22px;
-  max-width: 900px;
+  font-size: 24px;
+  max-width: 950px;
   margin: 0 auto;
-  line-height: 1.6;
+  line-height: 1.7;
+  font-weight: 400;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.2);
 }
 
 /* Legislation Section */
 .legislation-section {
-  padding: 80px 0;
-  background: linear-gradient(135deg, #FFF8E1 0%, #FFECB3 100%);
+  padding: 100px 0;
+  background: linear-gradient(135deg, #FFF8E1 0%, #FFE082 100%);
+  position: relative;
 }
 
 .section-header {
   text-align: center;
-  margin-bottom: 50px;
+  margin-bottom: 60px;
+  animation: fadeInUp 0.8s ease;
 }
 
 .section-header h2 {
-  font-size: 42px;
-  color: #6B7FBD;
-  font-weight: bold;
-  margin-bottom: 15px;
+  font-size: 48px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 900;
+  margin-bottom: 18px;
 }
 
 .section-header h3 {
-  font-size: 28px;
-  color: #333;
-  margin-bottom: 10px;
+  font-size: 32px;
+  color: #2d3748;
+  margin-bottom: 15px;
+  font-weight: 700;
 }
 
 .legislation-intro {
   text-align: center;
-  font-size: 18px;
-  color: #555;
-  max-width: 900px;
-  margin: 0 auto 50px;
-  line-height: 1.7;
+  font-size: 19px;
+  color: #4a5568;
+  max-width: 950px;
+  margin: 0 auto 60px;
+  line-height: 1.8;
+  font-weight: 500;
 }
 
 .legislation-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 35px;
 }
 
 .legislation-card {
   background: white;
-  padding: 35px 25px;
-  border-radius: 12px;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: fadeInUp 0.8s ease both;
+  position: relative;
+  overflow: hidden;
 }
 
+.legislation-card::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #E53935, #FF7043, #FFA726);
+  transform: scaleX(0);
+  transition: transform 0.4s ease;
+}
+
+.legislation-card:hover::before {
+  transform: scaleX(1);
+}
+
+.legislation-card:nth-child(1) { animation-delay: 0.1s; }
+.legislation-card:nth-child(2) { animation-delay: 0.2s; }
+.legislation-card:nth-child(3) { animation-delay: 0.3s; }
+.legislation-card:nth-child(4) { animation-delay: 0.4s; }
+
 .legislation-card:hover {
-  transform: translateY(-8px);
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
 }
 
 .card-icon {
-  width: 70px;
-  height: 70px;
+  width: 80px;
+  height: 80px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0 auto 20px;
+  margin: 0 auto 25px;
   color: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  transition: all 0.4s ease;
+}
+
+.legislation-card:hover .card-icon {
+  transform: scale(1.1) rotate(360deg);
 }
 
 .card-icon.red {
-  background: #E53935;
+  background: linear-gradient(135deg, #E53935, #C62828);
 }
 
 .card-icon.orange {
-  background: #FF7043;
+  background: linear-gradient(135deg, #FF7043, #F4511E);
 }
 
 .card-icon.yellow {
-  background: #FFA726;
+  background: linear-gradient(135deg, #FFA726, #FB8C00);
 }
 
 .legislation-card h4 {
-  font-size: 20px;
-  color: #333;
-  margin-bottom: 12px;
+  font-size: 22px;
+  color: #2d3748;
+  margin-bottom: 15px;
   text-align: center;
-  min-height: 50px;
+  min-height: 55px;
+  font-weight: 700;
 }
 
 .legislation-card p {
-  font-size: 15px;
-  color: #666;
+  font-size: 16px;
+  color: #4a5568;
   text-align: center;
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
 /* Delivers Section */
 .delivers-section {
-  padding: 80px 0;
-  background: white;
+  padding: 100px 0;
+  background: linear-gradient(to bottom, #ffffff 0%, #f8f9fa 100%);
 }
 
 .delivers-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 35px;
-  margin-bottom: 50px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  margin-bottom: 60px;
 }
 
 .deliver-card {
-  background: linear-gradient(135deg, #6B7FBD 0%, #8B9FDD 100%);
-  padding: 40px 30px;
-  border-radius: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 45px 35px;
+  border-radius: 20px;
   text-align: center;
   color: white;
-  transition: transform 0.3s ease;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.deliver-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+  transform: scale(0);
+  transition: transform 0.6s ease;
+}
+
+.deliver-card:hover::before {
+  transform: scale(1);
 }
 
 .deliver-card:hover {
-  transform: translateY(-10px);
+  transform: translateY(-15px) scale(1.02);
+  box-shadow: 0 25px 60px rgba(102, 126, 234, 0.5);
 }
 
 .deliver-icon {
-  width: 80px;
-  height: 80px;
+  width: 90px;
+  height: 90px;
   background: white;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0 auto 20px;
-  color: #6B7FBD;
+  margin: 0 auto 25px;
+  color: #667eea;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  transition: all 0.4s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.deliver-card:hover .deliver-icon {
+  transform: scale(1.15) rotate(360deg);
 }
 
 .deliver-card h4 {
-  font-size: 22px;
-  margin-bottom: 12px;
-  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 15px;
+  font-weight: 800;
+  position: relative;
+  z-index: 1;
 }
 
 .deliver-card p {
-  font-size: 16px;
-  line-height: 1.6;
+  font-size: 17px;
+  line-height: 1.7;
+  position: relative;
+  z-index: 1;
 }
 
 .delivers-banner {
-  background: linear-gradient(135deg, #FF7043 0%, #FF8A65 100%);
-  padding: 40px;
-  border-radius: 12px;
+  background: linear-gradient(135deg, #FF6B6B 0%, #FF8E53 100%);
+  padding: 50px;
+  border-radius: 20px;
   text-align: center;
+  box-shadow: 0 20px 60px rgba(255,107,107,0.3);
+  animation: fadeInUp 0.8s ease;
 }
 
 .delivers-banner p {
-  font-size: 24px;
+  font-size: 26px;
   color: white;
   margin: 0;
-  line-height: 1.6;
+  line-height: 1.7;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.2);
 }
 
 /* Included Section */
 .included-section {
-  padding: 80px 0;
-  background: linear-gradient(135deg, #E3F2FD 0%, #BBDEFB 100%);
+  padding: 100px 0;
+  background: linear-gradient(135deg, #E3F2FD 0%, #90CAF9 100%);
+  position: relative;
 }
 
 .included-grid {
   display: grid;
-  gap: 30px;
+  gap: 35px;
 }
 
 .included-item {
   background: white;
-  padding: 35px;
-  border-radius: 12px;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
   display: flex;
-  gap: 25px;
+  gap: 30px;
   align-items: start;
-  transition: transform 0.3s ease;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 2px solid transparent;
 }
 
 .included-item:hover {
-  transform: translateX(10px);
+  transform: translateX(15px) scale(1.01);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+  border-color: #667eea;
 }
 
 .item-number {
-  width: 60px;
-  height: 60px;
-  background: linear-gradient(135deg, #FF7043 0%, #FF8A65 100%);
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #FF6B6B 0%, #FF8E53 100%);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 28px;
-  font-weight: bold;
+  font-size: 32px;
+  font-weight: 900;
   color: white;
   flex-shrink: 0;
+  box-shadow: 0 10px 30px rgba(255,107,107,0.4);
+  transition: all 0.4s ease;
+}
+
+.included-item:hover .item-number {
+  transform: scale(1.15) rotate(360deg);
 }
 
 .item-content h4 {
-  font-size: 22px;
-  color: #333;
-  margin-bottom: 15px;
+  font-size: 24px;
+  color: #2d3748;
+  margin-bottom: 18px;
+  font-weight: 800;
 }
 
 .item-content ul {
@@ -234,17 +374,21 @@
 }
 
 .item-content ul li {
-  padding: 8px 0;
-  color: #555;
-  font-size: 16px;
-  line-height: 1.6;
+  padding: 10px 0;
+  color: #4a5568;
+  font-size: 17px;
+  line-height: 1.7;
+  position: relative;
+  padding-left: 30px;
 }
 
 .item-content ul li:before {
-  content: "✓ ";
+  content: "✓";
   color: #4CAF50;
   font-weight: bold;
-  margin-right: 8px;
+  position: absolute;
+  left: 0;
+  font-size: 20px;
 }
 
 /* Comparison Section */
