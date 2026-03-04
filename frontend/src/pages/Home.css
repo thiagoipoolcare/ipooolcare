@@ -3,6 +3,12 @@
   overflow-x: hidden;
 }
 
+/* Compensar o header fixo */
+.hero-carousel {
+  margin-top: -90px;
+  padding-top: 90px;
+}
+
 .container {
   max-width: 1400px;
   margin: 0 auto;
