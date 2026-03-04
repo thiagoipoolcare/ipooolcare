@@ -3,10 +3,10 @@
   overflow-x: hidden;
 }
 
-/* Compensar o header fixo */
+/* Hero ocupa tela completa sem compensação do header */
 .hero-carousel {
-  margin-top: -90px;
-  padding-top: 90px;
+  margin-top: 0;
+  padding-top: 0;
 }
 
 .container {
@@ -58,7 +58,7 @@
 .hero-carousel {
   position: relative;
   height: 100vh;
-  min-height: 700px;
+  min-height: 100vh;
   overflow: hidden;
 }
 
@@ -76,7 +76,7 @@
 
 .carousel-title {
   position: absolute;
-  top: 45%;
+  top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   z-index: 3;
