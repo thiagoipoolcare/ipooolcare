@@ -50,9 +50,9 @@
 
 /* Hero Carousel */
 .hero-carousel {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
-  padding: 80px 0 100px;
   position: relative;
+  height: 100vh;
+  min-height: 700px;
   overflow: hidden;
 }
 
@@ -63,45 +63,44 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: 
-    radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
-    radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.85) 0%, rgba(118, 75, 162, 0.85) 50%, rgba(240, 147, 251, 0.85) 100%);
+  z-index: 1;
   pointer-events: none;
 }
 
 .carousel-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 3;
   text-align: center;
-  margin-bottom: 50px;
   animation: fadeInUp 0.8s ease;
-  position: relative;
-  z-index: 1;
+  width: 100%;
+  padding: 0 30px;
 }
 
 .carousel-title h2 {
   color: white;
-  font-size: 52px;
-  font-weight: bold;
+  font-size: 72px;
+  font-weight: 900;
   margin: 0;
-  text-shadow: 0 4px 15px rgba(0,0,0,0.2);
-  letter-spacing: 1px;
+  text-shadow: 0 8px 30px rgba(0,0,0,0.5);
+  letter-spacing: 2px;
+  line-height: 1.2;
 }
 
 .carousel-container {
   position: relative;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 80px;
-  animation: fadeInUp 1s ease 0.2s both;
+  width: 100%;
+  height: 100%;
 }
 
 .carousel-slides {
-  position: relative;
+  position: absolute;
   width: 100%;
-  height: 550px;
-  border-radius: 20px;
-  overflow: hidden;
-  box-shadow: 0 25px 60px rgba(0,0,0,0.4);
-  border: 3px solid rgba(255,255,255,0.2);
+  height: 100%;
+  z-index: 0;
 }
 
 .carousel-slide {
@@ -113,38 +112,39 @@
   background-size: cover;
   background-position: center;
   opacity: 0;
-  transition: opacity 1s ease, transform 1s ease;
-  transform: scale(1.1);
+  transition: opacity 2s ease, transform 20s ease;
+  transform: scale(1);
 }
 
 .carousel-slide.active {
   opacity: 1;
-  transform: scale(1);
+  transform: scale(1.1);
 }
 
 .carousel-btn {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  background: rgba(255, 255, 255, 0.95);
-  border: none;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.3);
   border-radius: 50%;
-  width: 70px;
-  height: 70px;
+  width: 80px;
+  height: 80px;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   z-index: 10;
-  color: #667eea;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  color: white;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
 }
 
 .carousel-btn:hover {
-  background: white;
+  background: rgba(255, 255, 255, 0.3);
   transform: translateY(-50%) scale(1.15);
-  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+  box-shadow: 0 15px 50px rgba(0,0,0,0.5);
 }
 
 .carousel-btn:active {
@@ -152,39 +152,44 @@
 }
 
 .carousel-btn.prev {
-  left: 10px;
+  left: 40px;
 }
 
 .carousel-btn.next {
-  right: 10px;
+  right: 40px;
 }
 
 .carousel-dots {
+  position: absolute;
+  bottom: 50px;
+  left: 50%;
+  transform: translateX(-50%);
   display: flex;
   justify-content: center;
-  gap: 15px;
-  margin-top: 40px;
+  gap: 18px;
+  z-index: 3;
 }
 
 .dot {
-  width: 14px;
-  height: 14px;
+  width: 16px;
+  height: 16px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.4);
-  border: 2px solid white;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(5px);
+  border: 2px solid rgba(255, 255, 255, 0.6);
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: all 0.4s ease;
 }
 
 .dot:hover {
-  background: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.6);
   transform: scale(1.2);
 }
 
 .dot.active {
   background: white;
-  transform: scale(1.4);
-  box-shadow: 0 0 20px rgba(255,255,255,0.8);
+  transform: scale(1.5);
+  box-shadow: 0 0 25px rgba(255,255,255,0.9);
 }
 
 /* Problems Section */
@@ -612,40 +617,46 @@
 }
 
 .technology-content {
-  display: grid;
-  grid-template-columns: 1.2fr 1fr;
+  display: flex;
+  flex-direction: column;
   gap: 60px;
-  align-items: center;
   max-width: 1200px;
   margin: 0 auto;
+  align-items: center;
+}
+
+.technology-text {
+  width: 100%;
 }
 
 .technology-text p {
-  font-size: 22px;
+  font-size: 24px;
   color: #4a5568;
   line-height: 2;
-  padding: 40px;
+  padding: 45px 50px;
   background: white;
   border-radius: 20px;
   box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+  text-align: center;
 }
 
 .technology-image {
+  width: 100%;
+  max-width: 900px;
   position: relative;
   animation: float 6s ease-in-out infinite;
 }
 
 .technology-image img {
   width: 100%;
-  max-width: 600px;
-  margin: 0 auto;
+  height: auto;
   display: block;
-  filter: drop-shadow(0 20px 40px rgba(0,0,0,0.15));
+  filter: drop-shadow(0 25px 60px rgba(0,0,0,0.2));
   transition: transform 0.5s ease;
 }
 
 .technology-image:hover img {
-  transform: scale(1.05);
+  transform: scale(1.03);
 }
 
 /* ART Inteligente Section */
@@ -1518,44 +1529,67 @@
 /* Responsive Design */
 @media (max-width: 992px) {
   .problems-content,
-  .technology-content,
   .about-content {
     grid-template-columns: 1fr;
   }
   
-  .carousel-container {
-    padding: 0 60px;
+  .hero-carousel {
+    height: 80vh;
+    min-height: 600px;
   }
   
-  .carousel-slides {
-    height: 400px;
+  .carousel-title h2 {
+    font-size: 48px;
+  }
+  
+  .carousel-btn {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .carousel-btn.prev {
+    left: 20px;
+  }
+  
+  .carousel-btn.next {
+    right: 20px;
   }
   
   .contact-grid {
     grid-template-columns: 1fr;
   }
-  
-  .carousel-title h2 {
-    font-size: 40px;
-  }
 }
 
 @media (max-width: 768px) {
+  .hero-carousel {
+    height: 70vh;
+    min-height: 500px;
+  }
+  
   .carousel-title h2 {
-    font-size: 34px;
-  }
-  
-  .carousel-container {
-    padding: 0 50px;
-  }
-  
-  .carousel-slides {
-    height: 320px;
+    font-size: 36px;
   }
   
   .carousel-btn {
     width: 50px;
     height: 50px;
+  }
+  
+  .carousel-btn.prev {
+    left: 15px;
+  }
+  
+  .carousel-btn.next {
+    right: 15px;
+  }
+  
+  .carousel-dots {
+    bottom: 30px;
+  }
+  
+  .technology-text p {
+    font-size: 20px;
+    padding: 35px 30px;
   }
   
   .problems-text h2,
