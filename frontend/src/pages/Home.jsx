@@ -245,6 +245,363 @@ const Home = () => {
         </div>
       </section>
 
+      {/* ART Inteligente Section */}
+      <section id="art-inteligente" className="art-inteligente-section">
+        <div className="container">
+          {/* Slide 1 - Header */}
+          <div className="art-header">
+            <h2>ART Inteligente</h2>
+            <p className="art-subtitle">Responsabilidade Técnica com Monitoramento 24/7<br/>e Formação dos "Ninjas da Piscina"</p>
+          </div>
+
+          {/* Slide 2 - Resolução 332/25 */}
+          <div className="art-resolucao">
+            <h3>Resolução 332/25</h3>
+            <h4>O que a legislação exige:</h4>
+            <p className="art-intro">A legislação exige <strong>responsável técnico com emissão de ART</strong> para piscinas de uso coletivo. Isso significa que no cenário atual há:</p>
+            
+            <div className="art-problems-grid">
+              <div className="art-problem-card">
+                <h5>Responsabilidade técnica passiva e reativa</h5>
+              </div>
+              <div className="art-problem-card">
+                <h5>Falta de supervisão contínua dos parâmetros</h5>
+              </div>
+              <div className="art-problem-card">
+                <h5>Risco operacional elevado sem monitoramento</h5>
+              </div>
+              <div className="art-problem-card">
+                <h5>Equipes operacionais sem capacitação técnica</h5>
+              </div>
+              <div className="art-problem-card">
+                <h5>Ausência de transparência para os usuários</h5>
+              </div>
+              <div className="art-problem-card">
+                <h5>Dados técnicos desorganizados e inacessíveis</h5>
+              </div>
+            </div>
+
+            <div className="art-resultado-banner">
+              <p>O resultado: Conformidade legal sem gestão técnica real.</p>
+            </div>
+          </div>
+
+          {/* Slide 3 - Base Sólida */}
+          <div className="art-base-solida">
+            <h3>Base Sólida</h3>
+            <h4>O Que a iPoolCare entrega</h4>
+            
+            <div className="art-delivers-grid">
+              <div className="art-deliver-item">
+                <div className="deliver-icon">📋</div>
+                <h5>Gestão Operacional</h5>
+                <p>Organização de rotinas, manutenção preventiva e controle de produtos químicos.</p>
+              </div>
+              <div className="art-deliver-item">
+                <div className="deliver-icon">🎧</div>
+                <h5>Suporte Técnico</h5>
+                <p>Equipe especializada disponível para orientação e resolução ágil de problemas.</p>
+              </div>
+              <div className="art-deliver-item">
+                <div className="deliver-icon">📊</div>
+                <h5>Relatórios e Análises</h5>
+                <p>Dados estruturados e históricos sobre a performance das piscinas.</p>
+              </div>
+              <div className="art-deliver-item">
+                <div className="deliver-icon">📡</div>
+                <h5>Integração IoT</h5>
+                <p>Compatibilidade total com sistemas de dosagem automática e sensores.</p>
+              </div>
+            </div>
+
+            <div className="art-transform-banner">
+              <p>Transformando soluções em <strong>Gestão Técnica Inteligente</strong> com responsabilidade formal e monitoramento contínuo.</p>
+            </div>
+          </div>
+
+          {/* Slide 4 - IPOOLCARE ART INTELIGENTE */}
+          <div className="art-valor-real">
+            <h3>IPOOLCARE ART INTELIGENTE</h3>
+            <h4>Mais do que cumprir uma exigência legal, entregamos valor real</h4>
+            
+            <div className="art-valor-grid">
+              <div className="art-valor-card">
+                <div className="valor-icon">⚖️</div>
+                <h5>Segurança Jurídica</h5>
+                <p>ART formal com profissional habilitado.</p>
+              </div>
+              <div className="art-valor-card">
+                <div className="valor-icon">⚙️</div>
+                <h5>Gestão Técnica</h5>
+                <p>Análise periódica e diretrizes formais.</p>
+              </div>
+              <div className="art-valor-card">
+                <div className="valor-icon">📡</div>
+                <h5>Monitoramento 24/7</h5>
+                <p>Tecnologia IoT exclusiva em tempo real.</p>
+              </div>
+              <div className="art-valor-card">
+                <div className="valor-icon">📱</div>
+                <h5>Transparência</h5>
+                <p>Dados disponíveis 24h para gestão e usuários.</p>
+              </div>
+              <div className="art-valor-card">
+                <div className="valor-icon">👨‍🏫</div>
+                <h5>Capacitação</h5>
+                <p>Formação dos "Ninjas da Piscina".</p>
+              </div>
+            </div>
+
+            <div className="art-protege-banner">
+              <p>Protege juridicamente, sanitariamente e operacionalmente.</p>
+            </div>
+          </div>
+
+          {/* Slide 5 - O Que Está Incluso */}
+          <div className="art-pilares">
+            <h3>O Que Está Incluso</h3>
+            <h4 className="pilares-subtitle">OS 5 PILARES DA SOLUÇÃO</h4>
+
+            <div className="art-pilares-grid">
+              <div className="art-pilar-card">
+                <div className="pilar-number">1</div>
+                <div className="pilar-content">
+                  <h5>Responsabilidade Técnica Formal</h5>
+                  <ul>
+                    <li>Profissional habilitado responsável</li>
+                    <li>Emissão de ART conforme legislação</li>
+                    <li>Assunção formal de responsabilidade</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="art-pilar-card">
+                <div className="pilar-number">2</div>
+                <div className="pilar-content">
+                  <h5>Monitoramento Remoto 24/7</h5>
+                  <ul>
+                    <li>Acompanhamento contínuo dos parâmetros</li>
+                    <li>Supervisão da automação de dosagem</li>
+                    <li>Controle remoto da casa de máquinas</li>
+                    <li>Histórico técnico estruturado</li>
+                    <li>Identificação preventiva de falhas</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="art-pilar-card">
+                <div className="pilar-number">3</div>
+                <div className="pilar-content">
+                  <h5>Gestão Técnica Contínua</h5>
+                  <ul>
+                    <li>Análise periódica de parâmetros</li>
+                    <li>Diretrizes técnicas formais</li>
+                    <li>Relatórios técnicos detalhados</li>
+                    <li>Suporte ao síndico e administração</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="art-pilar-card">
+                <div className="pilar-number">4</div>
+                <div className="pilar-content">
+                  <h5>Transparência Total</h5>
+                  <ul>
+                    <li>Dados disponíveis 24h por dia</li>
+                    <li>Painel técnico para gestão</li>
+                    <li>Exibição dos parâmetros aos usuários</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="art-pilar-card">
+                <div className="pilar-number">5</div>
+                <div className="pilar-content">
+                  <h5>Formação dos "Ninjas da Piscina"</h5>
+                  <ul>
+                    <li>Treinamento técnico sobre qualidade da água</li>
+                    <li>Procedimentos seguros de operação</li>
+                    <li>Manuseio correto de produtos químicos</li>
+                    <li>Rotinas preventivas e identificação de riscos</li>
+                    <li>Alinhamento com protocolos iPoolCare</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Slide 6 - Comparativo */}
+          <div className="art-comparison">
+            <h3>COMPARATIVO ESTRATÉGICO</h3>
+            <p className="comparison-subtitle">ART Tradicional vs iPoolCare ART Inteligente</p>
+            
+            <div className="comparison-wrapper">
+              <div className="comparison-column tradicional">
+                <h4>ART Tradicional</h4>
+                <div className="comparison-item">
+                  <p className="item-label">MODELO DE ATUAÇÃO</p>
+                  <p className="item-value">Documento anual</p>
+                </div>
+                <div className="comparison-item">
+                  <p className="item-label">RESPONSABILIDADE</p>
+                  <p className="item-value">Responsabilidade passiva</p>
+                </div>
+                <div className="comparison-item">
+                  <p className="item-label">SUPERVISÃO</p>
+                  <p className="item-value">Sem supervisão remota</p>
+                </div>
+                <div className="comparison-item">
+                  <p className="item-label">CAPACITAÇÃO</p>
+                  <p className="item-value">Sem capacitação da equipe</p>
+                </div>
+                <div className="comparison-item">
+                  <p className="item-label">TRANSPARÊNCIA</p>
+                  <p className="item-value">Sem transparência</p>
+                </div>
+                <div className="comparison-item">
+                  <p className="item-label">RISCO</p>
+                  <p className="item-value">Risco operacional elevado</p>
+                </div>
+              </div>
+
+              <div className="comparison-column inteligente">
+                <h4>iPoolCare ART Inteligente</h4>
+                <div className="comparison-item">
+                  <p className="item-label">MODELO DE ATUAÇÃO</p>
+                  <p className="item-value">Gestão técnica contínua</p>
+                </div>
+                <div className="comparison-item">
+                  <p className="item-label">RESPONSABILIDADE</p>
+                  <p className="item-value">Monitoramento 24/7</p>
+                </div>
+                <div className="comparison-item">
+                  <p className="item-label">SUPERVISÃO</p>
+                  <p className="item-value">Tecnologia IoT exclusiva</p>
+                </div>
+                <div className="comparison-item">
+                  <p className="item-label">CAPACITAÇÃO</p>
+                  <p className="item-value">Formação dos "Ninjas"</p>
+                </div>
+                <div className="comparison-item">
+                  <p className="item-label">TRANSPARÊNCIA</p>
+                  <p className="item-value">Dados acessíveis aos usuários</p>
+                </div>
+                <div className="comparison-item">
+                  <p className="item-label">RISCO</p>
+                  <p className="item-value">Risco mitigado</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="comparison-footer-banner">
+              <p>A ART tradicional protege formalmente.<br/>A iPoolCare ART Inteligente protege <strong>juridicamente, sanitariamente e operacionalmente</strong>.</p>
+            </div>
+          </div>
+
+          {/* Slide 7 - Requisitos e Planos */}
+          <div className="art-plans">
+            <h3>Requisitos e Planos</h3>
+            <p className="plans-subtitle">Modelo de Precificação Mensal Recorrente</p>
+
+            <div className="plans-container">
+              <div className="requisitos-card">
+                <h4>Requisitos para Adesão</h4>
+                
+                <div className="requisito-section">
+                  <h5>ESTRUTURA TÉCNICA</h5>
+                  <ul>
+                    <li>Casa de máquinas adequada</li>
+                    <li>Sistema de filtração funcional</li>
+                    <li>Automação básica de dosagem</li>
+                    <li>Internet estável</li>
+                  </ul>
+                </div>
+
+                <div className="requisito-section">
+                  <h5>CONDIÇÕES OPERACIONAIS</h5>
+                  <ul>
+                    <li>Reposição adequada de água</li>
+                    <li>Manutenção preventiva</li>
+                    <li>Colaborador responsável</li>
+                  </ul>
+                </div>
+
+                <div className="requisito-section">
+                  <h5>COMPROMISSO</h5>
+                  <ul>
+                    <li>Cumprimento de protocolos</li>
+                    <li>Permissão para auditorias</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="plans-pricing-grid">
+                <div className="pricing-card essencial">
+                  <div className="pricing-header">
+                    <div className="plan-medal">🥉</div>
+                    <h4>ESSENCIAL</h4>
+                    <div className="pricing-amount">R$ 2.000 - 2.500</div>
+                  </div>
+                  <div className="pricing-body">
+                    <ul>
+                      <li>ART + Monitoramento remoto</li>
+                      <li>Relatório mensal</li>
+                      <li>Treinamento inicial da equipe</li>
+                      <li>1 piscina</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div className="pricing-card avancado">
+                  <div className="pricing-header">
+                    <div className="plan-medal">🥈</div>
+                    <h4>AVANÇADO</h4>
+                    <div className="pricing-amount">R$ 2.500 - 3.000</div>
+                  </div>
+                  <div className="pricing-body">
+                    <ul>
+                      <li>Tudo do Essencial +</li>
+                      <li>Relatórios quinzenais</li>
+                      <li>Acompanhamento técnico proativo</li>
+                      <li>Reciclagem anual dos operadores</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div className="pricing-card premium">
+                  <div className="pricing-header">
+                    <div className="plan-medal">🥇</div>
+                    <h4>PREMIUM</h4>
+                    <div className="pricing-amount">R$ 3.000 - 4.000</div>
+                  </div>
+                  <div className="pricing-body">
+                    <ul>
+                      <li>Tudo do Avançado +</li>
+                      <li>Painel visível aos usuários</li>
+                      <li>Relatórios personalizados</li>
+                      <li>Treinamentos presenciais</li>
+                      <li>Certificação "Ninja da Piscina"</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Slide 8 - CTA */}
+          <div className="art-cta">
+            <h3>Vamos Transformar a Gestão da Sua Piscina?</h3>
+            <p>Garanta segurança jurídica, economia operacional e água saudável sempre.</p>
+            <a href="https://api.whatsapp.com/send?phone=5511982922298" className="art-cta-button" target="_blank" rel="noopener noreferrer">
+              Agende uma Avaliação
+            </a>
+            <div className="cta-logo">
+              <img src="https://ipoolcare.com/wp-content/uploads/2024/05/logo.png" alt="iPoolCare" />
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Testimonials Section */}
       <section id="depoimentos" className="testimonials-section">
         <div className="container">
