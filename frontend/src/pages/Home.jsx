@@ -11,7 +11,7 @@ const Home = () => {
     'https://ipoolcare.com/wp-content/uploads/2024/05/Imagem21-3.jpg',
     'https://ipoolcare.com/wp-content/uploads/2024/05/Imagem11-2.jpg',
     'https://ipoolcare.com/wp-content/uploads/2024/05/Imagem12-2.jpg',
-    'https://ipoolcare.com/wp-content/uploads/2024/05/Imagem13-2.jpg',
+    'https://ipoolcare.com/wp-content/uploads/2024/05/Imagem19-2.jpg',
     'https://ipoolcare.com/wp-content/uploads/2024/05/Imagem14-2.jpg',
     'https://ipoolcare.com/wp-content/uploads/2024/05/Imagem15-2.jpg',
     'https://ipoolcare.com/wp-content/uploads/2024/05/Imagem16-2.jpg',
