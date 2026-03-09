@@ -46,7 +46,7 @@ const Header = () => {
           <button onClick={() => scrollToSection('solucao')} className="nav-link">A Solução</button>
           <button onClick={() => scrollToSection('vantagens')} className="nav-link">Vantagens e Benefícios</button>
           <button onClick={() => scrollToSection('tecnologia')} className="nav-link">A Tecnologia</button>
-          <button onClick={() => scrollToSection('art-inteligente')} className="nav-link">ART Inteligente</button>
+          <button onClick={() => scrollToSection('rti')} className="nav-link">RTI</button>
           <button onClick={() => scrollToSection('depoimentos')} className="nav-link">Depoimentos</button>
           <button onClick={() => scrollToSection('missao')} className="nav-link">Missão, Visão e Valores</button>
           <button onClick={() => scrollToSection('nos')} className="nav-link">Nós</button>
